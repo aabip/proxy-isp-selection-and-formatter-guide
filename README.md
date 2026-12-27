@@ -71,6 +71,16 @@ curl -x "http://user:p%40ss%231@198.51.100.10:12321" [https://api.ipify.org]
 
 完整排错流程见：[《407 鉴权失败与连接超时排查手册》](https://aabip.com/docs/troubleshooting-407-timeout.html)。
 
+### 3. 命令行批量测速与 ISP/ASN 归属检测（`proxy_check.py`）
+
+本仓库内置零配置 Python 检测脚本，支持混合格式解析、自动转义密码特殊字符（防 407 报错）、多线程检测延迟、出口 IP、国家城市及 `ISP/Residential` vs `Datacenter/Hosting` 归属：
+
+```bash
+pip install -r requirements.txt
+cp proxies.example.txt proxies.txt
+# 默认按 HTTP 协议检测（如需默认按 SOCKS5 检测加 -s socks5）
+python3 proxy_check.py -f proxies.txt -w 10
+```
 ---
 
 ## 四、实战技术文档索引（37 篇持续更新）
