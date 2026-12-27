@@ -63,10 +63,10 @@
 
 ```bash
 # 错误示例：密码里的 @ 会截断主机地址解析
-curl -x "http://user:p@ss#1@198.51.100.10:12321" [https://api.ipify.org](https://api.ipify.org)
+curl -x "http://user:p@ss#1@198.51.100.10:12321" [https://api.ipify.org]
 
 # 正确示例：对密码执行标准 URL 编码（@ -> %40，# -> %23）
-curl -x "http://user:p%40ss%231@198.51.100.10:12321" [https://api.ipify.org](https://api.ipify.org)
+curl -x "http://user:p%40ss%231@198.51.100.10:12321" [https://api.ipify.org]
 ```
 
 完整排错流程见：[《407 鉴权失败与连接超时排查手册》](https://aabip.com/docs/troubleshooting-407-timeout.html)。
