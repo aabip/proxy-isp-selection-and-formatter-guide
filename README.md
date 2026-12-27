@@ -1,6 +1,6 @@
 # 全球静态住宅 ISP 与代理基础设施选型指南 · 格式转换工具
 
-[![Docs](https://img.shields.io/badge/技术文档-34%2B%20篇实战手册-0071e3?style=flat-square)](https://aabip.com/docs/)
+[![Docs](https://img.shields.io/badge/技术文档-37%20篇实战手册-0071e3?style=flat-square)](https://aabip.com/docs/)
 [![Tool](https://img.shields.io/badge/免费工具-代理格式一键批量转换-059669?style=flat-square)](https://aabip.com/docs/proxy-formatter.html)
 [![Protocols](https://img.shields.io/badge/协议支持-HTTP%20%7C%20HTTPS%20%7C%20SOCKS5-1d1d1f?style=flat-square)](https://aabip.com/)
 
@@ -41,7 +41,7 @@
 2. **核对下单前是否透明公开运营商（ISP）**
    - 盲盒式随机分配节点的渠道很难保证质量；正规静态住宅服务商通常允许在下单前直接查看并指定国家、州/城市与具体本土持牌 ISP（例如美国 CenturyLink / Lumen AS209、Comcast、AT&T 等）。
 3. **交叉验证多库地理一致性**
-   - 单个 IP 库偶尔存在数据库更新滞后（Database Lag）。建议使用 IPinfo + MaxMind + Ping0 / Scamalytics 多库交叉核对，确认国家、城市与时区一致，避免仅凭单一网站评分误判。详细原理见：[《IP 数据库更新滞后与纯净度核验指南》](https://aabip.com/docs/ip-purity-check-guide.html)。
+   - 单个 IP 库偶尔存在数据库更新滞后（Database Lag）。建议使用 IPinfo + MaxMind + Ping0 / Scamalytics 多库交叉核对，确认国家、城市与时区一致，避免仅凭单一网站评分误判。详细原理见：[《IP 纯净度检测工具实操教程》](https://aabip.com/docs/ip-purity-check-guide.html)。
 4. **确认独享隔离与原 IP 续费机制**
    - 电商与社媒主号务必选择**单用户专享（Dedicated）**或**全新一手（Premium）**静态住宅，避免多人共享导致的交叉污染，同时确认支持到期原 IP 无缝顺延。
 
@@ -67,3 +67,41 @@ curl -x "http://user:p@ss#1@198.51.100.10:12321" [https://api.ipify.org](https:/
 
 # 正确示例：对密码执行标准 URL 编码（@ -> %40，# -> %23）
 curl -x "http://user:p%40ss%231@198.51.100.10:12321" [https://api.ipify.org](https://api.ipify.org)
+```
+
+完整排错流程见：[《407 鉴权失败与连接超时排查手册》](https://aabip.com/docs/troubleshooting-407-timeout.html)。
+
+---
+
+## 四、实战技术文档索引（37 篇持续更新）
+
+- **选购、评测与避坑（新客必看）**
+  - [2026 静态住宅 IP（ISP）选购与评测指南：如何辨别真假原生家宽](https://aabip.com/docs/static-isp-buying-review-guide.html)
+  - [住宅 IP 怎么选不踩坑？静态住宅、动态住宅与机房 IP 实测场景对比](https://aabip.com/docs/residential-ip-selection-comparison.html)
+  - [海外 ISP 代理购买避坑手册：价格构成、ASN 验证与中文团队选型建议](https://aabip.com/docs/overseas-isp-proxy-buying-guide.html)
+- **快速上手与协议基础**
+  - [7 类代理全景选型表](https://aabip.com/docs/proxy-types-guide.html)
+  - [5 分钟新手入门：从选购开通到连通验证](https://aabip.com/docs/quickstart-5min.html)
+  - [HTTP vs SOCKS5 与 UDP 协议差异详解](https://aabip.com/docs/http-vs-socks5-udp.html)
+  - [账密鉴权与 IP 白名单双模式对比](https://aabip.com/docs/auth-userpass-vs-whitelist.html)
+  - [IPv6 代理兼容性测试与适用站点指南](https://aabip.com/docs/ipv6-proxy-compatibility-guide.html)
+- **跨境电商与指纹浏览器配置**
+  - [AdsPower 配置静态住宅 ISP 实操](https://aabip.com/docs/adspower-static-isp-setup.html)
+  - [比特浏览器（BitBrowser）批量导入配置](https://aabip.com/docs/bitbrowser-proxy-setup.html)
+  - [紫鸟与 HubStudio 代理配置教程](https://aabip.com/docs/ziniao-hubstudio-proxy-setup.html)
+  - [TikTok Shop / 亚马逊多店铺独立环境防关联指南](https://aabip.com/docs/tiktok-shop-isp-guide.html)
+- **区域原生 ISP 指南**
+  - [美国静态住宅 ISP 选型](https://aabip.com/docs/us-static-residential-isp.html) | [英国静态住宅](https://aabip.com/docs/uk-static-residential-isp.html) | [日本静态住宅](https://aabip.com/docs/jp-static-residential-isp.html) | [港台加 / 欧亚地区指南](https://aabip.com/docs/hk-tw-ca-static-isp.html)
+- **开发者接入与排错**
+  - [Python Requests / Playwright 代理接入](https://aabip.com/docs/python-requests-playwright-proxy.html)
+  - [Node.js Axios / Puppeteer 代理配置](https://aabip.com/docs/nodejs-axios-puppeteer-proxy.html)
+  - [Linux 终端 cURL / Git 代理设置](https://aabip.com/docs/linux-curl-git-proxy-setup.html)
+  - [407 鉴权失败与连接超时排查手册](https://aabip.com/docs/troubleshooting-407-timeout.html)
+
+---
+
+## 合规说明
+
+本仓库所有技术文档与工具仅用于跨境电商合规多店运营、海外广告地理验证、软件本地化测试及合法授权的数据采集等商业与研发场景。请严格遵守所在国家/地区及目标平台的法律法规与服务条款。
+
+© [安桥智联 · AAB](https://aabip.com/) · 技术支持与商务咨询：`support@aabip.com`
