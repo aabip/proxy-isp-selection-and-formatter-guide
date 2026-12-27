@@ -85,6 +85,8 @@ python3 proxy_check.py -f proxies.txt -w 10
 
 ## 四、实战技术文档索引（37 篇持续更新）
 
+> 全部 37 篇精炼速查版（Cheat Sheet）已收纳至本仓库 [guides/ 目录](./guides/README.md)，支持直接在 GitHub 站内检索。
+
 - **选购、评测与避坑（新客必看）**
   - [2026 静态住宅 IP（ISP）选购与评测指南：如何辨别真假原生家宽](https://aabip.com/docs/static-isp-buying-review-guide.html)
   - [住宅 IP 怎么选不踩坑？静态住宅、动态住宅与机房 IP 实测场景对比](https://aabip.com/docs/residential-ip-selection-comparison.html)
